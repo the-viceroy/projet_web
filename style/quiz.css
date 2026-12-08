@@ -1,0 +1,31 @@
+.question {
+	margin: 0 0 16px;
+	padding: 14px 20px;
+	background-color: #fff;
+	border: 1px solid #dde1e7;
+	border-radius: 6px;
+}
+
+.question legend {
+	float: left;
+	width: 100%;
+	margin-bottom: 8px;
+	font-weight: bold;
+}
+
+.question input {
+	clear: left;
+	margin-right: 8px;
+}
+
+#resultat:not(:empty) {
+	margin-top: 24px;
+}
+
+.correct {
+	color: #1a7f37;
+}
+
+.faux {
+	color: #b42318;
+}

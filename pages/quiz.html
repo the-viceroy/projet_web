@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Quiz</title>
+	<link rel="stylesheet" href="../style/style.css">
+	<link rel="stylesheet" href="../style/formulaire.css">
+	<link rel="stylesheet" href="../style/quiz.css">
+</head>
+<body>
+	<main class="page">
+		<section>
+			<h2 class="titre-page">Quiz : les bases du web</h2>
+			<p>Répondez aux 12 questions puis cliquez sur « Valider ».</p>
+			<form id="quiz">
+				<fieldset class="question">
+					<legend>1. Que signifie HTML ?</legend>
+					<input type="radio" name="q1" id="q1a" value="1" required> <label for="q1a">HyperText Markup Language</label><br>
+					<input type="radio" name="q1" id="q1b" value="0"> <label for="q1b">High Tech Modern Language</label><br>
+					<input type="radio" name="q1" id="q1c" value="0"> <label for="q1c">HyperTransfer Machine Language</label><br>
+				</fieldset>
+				<fieldset class="question">
+					<legend>2. Que signifie CSS ?</legend>
+					<input type="radio" name="q2" id="q2a" value="1" required> <label for="q2a">Cascading Style Sheets</label><br>
+					<input type="radio" name="q2" id="q2b" value="0"> <label for="q2b">Computer Style System</label><br>
+					<input type="radio" name="q2" id="q2c" value="0"> <label for="q2c">Creative Style Syntax</label><br>
+				</fieldset>
+				<fieldset class="question">
+					<legend>3. Quelle balise crée un lien hypertexte ?</legend>
+					<input type="radio" name="q3" id="q3a" value="0" required> <label for="q3a">&lt;link&gt;</label><br>
+					<input type="radio" name="q3" id="q3b" value="0"> <label for="q3b">&lt;href&gt;</label><br>
+					<input type="radio" name="q3" id="q3c" value="1"> <label for="q3c">&lt;a&gt;</label><br>
+				</fieldset>
+				<fieldset class="question">
+					<legend>4. Quel attribut donne le texte alternatif d'une image ?</legend>
+					<input type="radio" name="q4" id="q4a" value="0" required> <label for="q4a">src</label><br>
+					<input type="radio" name="q4" id="q4b" value="0"> <label for="q4b">title</label><br>
+					<input type="radio" name="q4" id="q4c" value="1"> <label for="q4c">alt</label><br>
+				</fieldset>
+				<fieldset class="question">
+					<legend>5. Quelle balise sémantique contient le menu de navigation ?</legend>
+					<input type="radio" name="q5" id="q5a" value="0" required> <label for="q5a">&lt;menu-principal&gt;</label><br>
+					<input type="radio" name="q5" id="q5b" value="1"> <label for="q5b">&lt;nav&gt;</label><br>
+					<input type="radio" name="q5" id="q5c" value="0"> <label for="q5c">&lt;aside&gt;</label><br>
+				</fieldset>
+				<fieldset class="question">
+					<legend>6. Quelle balise crée une liste numérotée ?</legend>
+					<input type="radio" name="q6" id="q6a" value="1" required> <label for="q6a">&lt;ol&gt;</label><br>
+					<input type="radio" name="q6" id="q6b" value="0"> <label for="q6b">&lt;li&gt;</label><br>
+					<input type="radio" name="q6" id="q6c" value="0"> <label for="q6c">&lt;ul&gt;</label><br>
+				</fieldset>
+				<fieldset class="question">
+					<legend>7. Quelle balise insère une page dans une autre page ?</legend>
+					<input type="radio" name="q7" id="q7a" value="0" required> <label for="q7a">&lt;embed-page&gt;</label><br>
+					<input type="radio" name="q7" id="q7b" value="1"> <label for="q7b">&lt;iframe&gt;</label><br>
+					<input type="radio" name="q7" id="q7c" value="0"> <label for="q7c">&lt;section&gt;</label><br>
+				</fieldset>
+				<fieldset class="question">
+					<legend>8. Quelle propriété CSS change la couleur du texte ?</legend>
+					<input type="radio" name="q8" id="q8a" value="0" required> <label for="q8a">text-color</label><br>
+					<input type="radio" name="q8" id="q8b" value="1"> <label for="q8b">color</label><br>
+					<input type="radio" name="q8" id="q8c" value="0"> <label for="q8c">font-color</label><br>
+				</fieldset>
+				<fieldset class="question">
+					<legend>9. Comment sélectionner en CSS l'élément d'identifiant « titre » ?</legend>
+					<input type="radio" name="q9" id="q9a" value="0" required> <label for="q9a">.titre</label><br>
+					<input type="radio" name="q9" id="q9b" value="1"> <label for="q9b">#titre</label><br>
+					<input type="radio" name="q9" id="q9c" value="0"> <label for="q9c">titre</label><br>
+				</fieldset>
+				<fieldset class="question">
+					<legend>10. Quelle balise relie un fichier CSS externe à une page ?</legend>
+					<input type="radio" name="q10" id="q10a" value="1" required> <label for="q10a">&lt;link&gt;</label><br>
+					<input type="radio" name="q10" id="q10b" value="0"> <label for="q10b">&lt;style&gt;</label><br>
+					<input type="radio" name="q10" id="q10c" value="0"> <label for="q10c">&lt;css&gt;</label><br>
+				</fieldset>
+				<fieldset class="question">
+					<legend>11. Quel type de champ permet de choisir une seule réponse parmi plusieurs ?</legend>
+					<input type="radio" name="q11" id="q11a" value="0" required> <label for="q11a">checkbox</label><br>
+					<input type="radio" name="q11" id="q11b" value="0"> <label for="q11b">text</label><br>
+					<input type="radio" name="q11" id="q11c" value="1"> <label for="q11c">radio</label><br>
+				</fieldset>
+				<fieldset class="question">
+					<legend>12. Quelle instruction JavaScript affiche une boîte de message ?</legend>
+					<input type="radio" name="q12" id="q12a" value="0" required> <label for="q12a">print()</label><br>
+					<input type="radio" name="q12" id="q12b" value="0"> <label for="q12b">echo()</label><br>
+					<input type="radio" name="q12" id="q12c" value="1"> <label for="q12c">alert()</label><br>
+				</fieldset>
+				<input class="bouton" type="submit" value="Valider">
+				<input class="bouton secondaire" type="reset" value="Recommencer">
+			</form>
+		</section>
+		<section id="resultat"></section>
+		<script src="../js/quiz.js"></script>
+	</main>
+</body>
+</html>
