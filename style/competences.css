@@ -1,0 +1,23 @@
+.tableau {
+	width: 100%;
+	border-collapse: collapse;
+	background-color: #fff;
+}
+
+.tableau th, .tableau td {
+	padding: 10px 14px;
+	text-align: left;
+	vertical-align: top;
+	border: 1px solid #dde1e7;
+}
+
+.tableau th {
+	color: #fff;
+	background-color: #1e2a3a;
+}
+
+.tableau td:first-child {
+	width: 35%;
+	font-weight: bold;
+	background-color: #eef1f5;
+}

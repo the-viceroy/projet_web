@@ -1,0 +1,30 @@
+/* Étiquettes (technologies, qualités...) */
+.etiquettes {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	padding: 0;
+	list-style: none;
+}
+
+.etiquettes li {
+	padding: 2px 12px;
+	font-size: 0.85em;
+	background-color: #e6f0f4;
+	border: 1px solid #c3dae4;
+	border-radius: 20px;
+}
+
+.etiquettes li.a-completer {
+	background-color: #fff3b0;
+}
+
+.statut {
+	margin-left: 6px;
+	padding: 1px 8px;
+	font-size: 0.75em;
+	font-weight: normal;
+	color: #7a5200;
+	background-color: #fdecc8;
+	border-radius: 4px;
+}

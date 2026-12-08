@@ -1,0 +1,15 @@
+.fiche {
+	display: grid;
+	grid-template-columns: 90px 1fr;
+	gap: 6px 12px;
+	margin: 0;
+}
+
+.fiche dt {
+	font-weight: bold;
+	color: #687383;
+}
+
+.fiche dd {
+	margin: 0;
+}

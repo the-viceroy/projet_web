@@ -1,0 +1,12 @@
+#citation {
+	margin: 0;
+	padding-left: 20px;
+	font-size: 1.1em;
+	font-style: italic;
+	border-left: 4px solid #1d6a8c;
+}
+
+.signature {
+	text-align: right;
+	color: #687383;
+}
