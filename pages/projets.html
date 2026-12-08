@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Projets professionnels</title>
+	<link rel="stylesheet" href="../style/style.css">
+	<link rel="stylesheet" href="../style/etiquettes.css">
+	<link rel="stylesheet" href="../style/projets.css">
+</head>
+<body>
+	<main class="page">
+		<section id="projets">
+			<h2 class="titre-page">Projets professionnels</h2>
+			<article class="carte large">
+				<h3><img class="logo-projet" src="../assets/software/seven_logo.png" alt="Logo de Seven" height="48"> Seven : gestion d'ateliers textiles <span class="statut">en cours</span></h3>
+				<p>Suivi du personnel, des machines et des chaînes de production, hébergé dans l'atelier : API, console d'administration web, application mobile et écran central en temps réel.</p>
+				<ul class="etiquettes"><li>Rust (axum, Leptos)</li><li>PostgreSQL</li><li>Flutter</li><li>Godot</li></ul>
+				<figure>
+					<img src="../assets/software/seven_erp.png" alt="Écran central de Seven montrant l'état des machines" width="700">
+					<figcaption>L'écran central de Seven</figcaption>
+				</figure>
+			</article>
+			<article class="carte large">
+				<h3><img class="logo-projet" src="../assets/software/k9/logo.png" alt="Logo de K9" height="48"> K9 : haut-parleur déclenché par le mouvement</h3>
+				<p>Un capteur radar déclenche la lecture d'un son. Une application mobile règle la piste et le volume par Bluetooth.</p>
+				<p>J'ai développé un prototype prêt pour la production, et j'ai modélisé puis imprimé en 3D son boîtier.</p>
+				<ul class="etiquettes"><li>ESP32 (C++)</li><li>Flutter</li><li>KiCad</li><li>Blender</li><li>Impression 3D</li></ul>
+				<div class="galerie">
+					<figure>
+						<img src="../assets/software/k9/boitier_3d.png" alt="Modèle 3D du boîtier K9 en vue éclatée">
+						<figcaption>Le boîtier modélisé en 3D (vue éclatée)</figcaption>
+					</figure>
+					<figure>
+						<img src="../assets/software/k9/concept.jpg" alt="Visuel de concept du produit K9 fixé au mur">
+						<figcaption>Visuel de concept du produit</figcaption>
+					</figure>
+					<figure class="pleine-largeur">
+						<img src="../assets/software/k9/schema.png" alt="Schéma électronique de K9">
+						<figcaption>Le schéma électronique (KiCad)</figcaption>
+					</figure>
+				</div>
+			</article>
+			<article class="carte large">
+				<h3>Metallic Sway : jeu vidéo <span class="statut">en cours</span></h3>
+				<p>Jeu d'exploration en 3D de type « metroidvania », où le personnage débloque de nouvelles capacités. J'ai développé moi-même son moteur de jeu : rendu 3D, collisions, animation et chargement des niveaux.</p>
+				<p>Je réalise ce projet seul et tout y est créé à la main : je conçois le jeu, je modélise, j'anime et je programme.</p>
+				<ul class="etiquettes"><li>Rust</li><li>wgpu</li><li>Moteur maison</li><li>Blender</li><li>Krita</li></ul>
+				<figure>
+					<a href="../assets/game_dev/metallic_sway_concept.jpg" target="_blank"><img src="../assets/game_dev/metallic_sway_concept.jpg" alt="Concept art de Metallic Sway : le personnage observe des ruines et une grande tour" width="700"></a>
+					<figcaption>Concept art réalisé avec Krita</figcaption>
+				</figure>
+				<div class="galerie">
+					<figure>
+						<a href="../assets/game_dev/metallic_sway.png" target="_blank"><img src="../assets/game_dev/metallic_sway.png" alt="Image du jeu Metallic Sway : le personnage devant une porte en ruine"></a>
+						<figcaption>Aperçu du jeu</figcaption>
+					</figure>
+					<figure>
+						<a href="../assets/game_dev/metallic_sway2.png" target="_blank"><img src="../assets/game_dev/metallic_sway2.png" alt="Image du jeu Metallic Sway : le personnage court près d'un arbre"></a>
+						<figcaption>Aperçu du jeu</figcaption>
+					</figure>
+				</div>
+			</article>
+			<article class="carte large">
+				<h3>Jim : gestion interne d'une usine <span class="statut">en service</span></h3>
+				<p>Gestion des utilisateurs, du stock, de la production et de la qualité. Ce système a été créé sur mesure pour Jasmine Electric Industries (Neomoov).</p>
+				<ul class="etiquettes"><li>Rust (axum, Leptos)</li><li>PostgreSQL</li></ul>
+				<div class="galerie">
+					<figure>
+						<a href="../assets/software/jim/accueil.png" target="_blank"><img src="../assets/software/jim/accueil.png" alt="Tableau de bord de Jim"></a>
+						<figcaption>Le tableau de bord (données de démonstration, cliquer pour agrandir)</figcaption>
+					</figure>
+					<figure>
+						<a href="../assets/software/jim/articles.png" target="_blank"><img src="../assets/software/jim/articles.png" alt="Liste des articles dans Jim"></a>
+						<figcaption>La gestion des articles (données de démonstration, cliquer pour agrandir)</figcaption>
+					</figure>
+				</div>
+			</article>
+			<article class="carte large">
+				<h3>Caisse : logiciel de caisse enregistreuse <span class="statut">en service</span></h3>
+				<p>Application de bureau en français : transactions, présence et rapports PDF. Ce logiciel est utilisé par Jasmine Electric Industries (Neomoov).</p>
+				<ul class="etiquettes"><li>Rust (GPUI)</li><li>SQLite</li></ul>
+				<div class="galerie">
+					<figure>
+						<a href="../assets/software/caisse/transactions.png" target="_blank"><img src="../assets/software/caisse/transactions.png" alt="Liste des transactions dans Caisse"></a>
+						<figcaption>Les transactions (données de démonstration, cliquer pour agrandir)</figcaption>
+					</figure>
+					<figure>
+						<a href="../assets/software/caisse/entites.png" target="_blank"><img src="../assets/software/caisse/entites.png" alt="Liste des entités dans Caisse"></a>
+						<figcaption>Les clients, fournisseurs et employés (données de démonstration, cliquer pour agrandir)</figcaption>
+					</figure>
+				</div>
+			</article>
+			<article class="carte large">
+				<h3>Moto électrique Neomoov : modélisation 3D</h3>
+				<p>Modélisation et rendu 3D d'un modèle de moto électrique à trois roues pour Neomoov.</p>
+				<ul class="etiquettes"><li>Blender</li><li>Modélisation 3D</li><li>Rendu</li></ul>
+				<div class="galerie galerie-moto">
+					<figure>
+						<a href="../assets/modeling/blender_viewport.png" target="_blank"><img src="../assets/modeling/blender_viewport.png" alt="Le modèle 3D de la moto dans Blender"></a>
+						<figcaption>Le modèle dans Blender</figcaption>
+					</figure>
+					<figure>
+						<a href="../assets/modeling/render.jpg" target="_blank"><img src="../assets/modeling/render.jpg" alt="Rendu de la moto électrique avec son toit et son coffre"></a>
+						<figcaption>Le rendu final</figcaption>
+					</figure>
+				</div>
+			</article>
+			<article class="carte">
+				<h3><img class="logo-projet" src="../assets/software/hestia_logo.png" alt="Logo de Hestia" height="48"> Hestia : contrôle des équipements d'un site <span class="statut">projet en équipe</span> <span class="statut">en service</span></h3>
+				<p>Plateforme pour piloter lampes, prises, rubans LED et écrans : serveur, application mobile, firmware ESP32 et jeux de lumière synchronisés avec la musique. La plateforme est actuellement en cours d'utilisation.</p>
+				<ul class="etiquettes"><li>Rust</li><li>PostgreSQL</li><li>MQTT</li><li>Flutter</li><li>C++</li><li>Godot</li></ul>
+			</article>
+			<article class="carte">
+				<h3>HadesLed : pilotage de rubans LED</h3>
+				<p>HadesLed contourne les limites des solutions existantes de contrôle des LED WS2812B : il permet d'utiliser simultanément plusieurs rubans LED, avec des signaux différents, sur un seul microcontrôleur ESP32.</p>
+				<p>Il utilise toutes les broches de sortie disponibles et gère jusqu'à 2048 LED par broche, alors que la bibliothèque officielle d'Adafruit devient instable vers 800 LED.</p>
+				<ul class="etiquettes"><li>C++</li><li>ESP32</li></ul>
+			</article>
+			<article class="carte">
+				<h3>Parchment : extension d'interfaces pour Godot <span class="statut">en cours</span></h3>
+				<p>Les écrans d'une application sont décrits par des fichiers de ressources au lieu d'être construits à la main.</p>
+				<ul class="etiquettes"><li>Godot</li><li>GDScript</li></ul>
+			</article>
+		</section>
+	</main>
+</body>
+</html>

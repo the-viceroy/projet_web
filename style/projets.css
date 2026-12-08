@@ -1,0 +1,49 @@
+#projets {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	gap: 16px;
+}
+
+#projets .carte {
+	margin: 0;
+}
+
+#projets .titre-page, #projets .large {
+	grid-column: 1 / -1;
+}
+
+#projets .titre-page {
+	margin-bottom: 8px;
+}
+
+#projets img {
+	border: 1px solid #dde1e7;
+}
+
+.logo-projet {
+	width: auto;
+	height: 48px;
+	vertical-align: middle;
+	margin-right: 6px;
+}
+
+#projets .logo-projet {
+	border: none;
+}
+
+.galerie {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 16px;
+	align-items: end;
+}
+
+.pleine-largeur {
+	grid-column: 1 / -1;
+}
+
+/* image large à gauche, image en hauteur à droite */
+.galerie-moto {
+	grid-template-columns: 2.5fr 1fr;
+	align-items: center;
+}
